@@ -1,0 +1,35 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.versionsBackup
+
+# Java
+*.class
+hs_err_pid*
+replay_pid*
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+
+# Spring Boot / logs
+spring.log
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Variaveis de ambiente
+.env

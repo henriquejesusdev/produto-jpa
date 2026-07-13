@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: produto-postgres
+    environment:
+      POSTGRES_USER: produto
+      POSTGRES_PASSWORD: produto123
+      POSTGRES_DB: produto_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - produto_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U produto -d produto_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  produto_postgres_data:
